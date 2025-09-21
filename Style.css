@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+.right_side {
+  /* Modify size here: */
+  --size: 50px;
+
+  display: block;
+  width: var(--size);
+  height: calc(var(--size) * 1.44);
+  background-color: #333;
+  border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+}

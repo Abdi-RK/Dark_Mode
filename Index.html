@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Mode</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body class="justify-center items-center flex">
+    <div id="container" class="flex flex-col p-8 justify-center items-center w-full h-lvh bg-gray-100 text-gray-900">
+        <!--Header of page-->
+        <header id="header" class="flex justify-between items-center w-full h-auto bg-gray-50 shadow top-0 fixed z-50 px-12 py-4">
+            <img src="/img/menu.png" alt="Menu" class="w-5 h-5 cursor-pointer">
+            <!--Btn Darck mode-->
+            <button id="ToggleBTN" onclick="DarkMode()" class="flex items-center justify-center bg-gray-200 rounded-full p-2 hover:bg-gray-300 transition-colors duration-300">
+                <img src="/img/moon.png" alt="  Dark Mode" class="w-5 h-5 cursor-pointer ml-4" id="darkModeToggle">
+            </button>
+        </header>
+        <!--Main content-->
+        <div class="left_side gap-6 flex flex-col justify-center items-center">
+            <h3 id="pragraph" class="text-gray-600 font-medium font-mono">Wellcome to aur website, we will give you anything</h3>
+            <h1 id="title" class="text-6xl font-bold text-gray-800">Co-Some <span class="text-blue-500">Tech</span></h1>
+            <button id="btn" class="bg-blue-500 outline-0 border-0 mt-6 text-white rounded shadow-md px-4 cursor-pointer py-2 hover:bg-blue-800 hover:scale-105 transition">Contact</button>
+        </div>
+       
+    </div>
+
+
+
+
+
+
+
+    <Script src="Script.js"></Script>
+</body>
+</html>
